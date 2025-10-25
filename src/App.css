@@ -1,0 +1,61 @@
+/* App.css - minimal so UI looks neat for the demo */
+body {
+  font-family: Arial, sans-serif;
+  padding: 24px;
+  background: #f7f7f7;
+}
+.card {
+  max-width: 520px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  box-sizing: border-box;
+}
+.card-element {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  margin-top: 6px;
+}
+button {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #6772e5;
+  color: white;
+}
+.result {
+  margin-top: 14px;
+  padding: 10px;
+  border-radius: 6px;
+}
+.result.success {
+  background: #e6ffed;
+  color: #064f1f;
+  border: 1px solid #b7f2c7;
+}
+.result.error {
+  background: #ffecec;
+  color: #6a1b1b;
+  border: 1px solid #f5b7b7;
+}
+.note {
+  margin-top: 12px;
+  color: #666;
+  font-size: 12px;
+}
